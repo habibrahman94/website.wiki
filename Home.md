@@ -1,1 +1,1 @@
-# Welcome to the [Habib.tech](habib.tech) wiki!
+# Welcome to the [Habib.tech](http://habib.tech) wiki!
